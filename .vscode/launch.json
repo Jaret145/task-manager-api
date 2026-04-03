@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flask Dev Server",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "flask",
+      "args": [
+        "run",
+        "--host=0.0.0.0",
+        "--port=5000",
+        "--debug"
+      ],
+      "env": {
+        "FLASK_APP": "src/app/__init__.py",
+        "FLASK_ENV": "development"
+      },
+      "jinja": true,
+      "justMyCode": true
+    },
+    {
+      "name": "Pytest (all tests)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": [
+        "tests/",
+        "-v"
+      ],
+      "justMyCode": false
+    }
+  ]
+}
